@@ -1,0 +1,21 @@
+{
+  "name": "sizing-bike-fit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SIZING 車架尺寸與騎姿配對計算器",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
